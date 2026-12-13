@@ -15,4 +15,6 @@ Students in the Faculty of Business rely on WhatsApp groups and personal drives 
 To be added.
 
 ## Benefits
-To be added.
+- One reliable place instead of scattered chat files
+- Students always see the latest version rather than forwarded copies
+- Saves time spent searching for missing course materials
