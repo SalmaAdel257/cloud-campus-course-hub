@@ -12,7 +12,9 @@ Students in the Faculty of Business rely on WhatsApp groups and personal drives 
 
 
 ## Target Users
-To be added.
+- Undergraduate students who need quick, organized access to lecture slides, assignments, and readings
+- Course instructors and teaching assistants sharing weekly materials and updates
+
 
 ## Benefits
 - One reliable place instead of scattered chat files
